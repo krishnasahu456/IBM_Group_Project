@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background-color: #1a2a6c;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 5px solid #b21f1f;
+}
+
+.main-wrapper {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 10px;
+}
+
+#voting-page, #result-page {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.candidate-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.candidate-box:hover {
+    background-color: #f9f9f9;
+}
+
+.vote-btn {
+    background-color: #760de5;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.switch-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 200px;
+}
+
+.nav-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.chart-box {
+    width: 100%;
+    height: 300px;
+}

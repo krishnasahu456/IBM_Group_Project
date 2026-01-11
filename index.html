@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System - IBM Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Secure Digital Voting System</h1>
+        <p>College Election 2026 - IBM Practical Project</p>
+    </header>
+
+    <div class="main-wrapper">
+
+        <div id="voting-page">
+            <h2 id="status-msg">Vote Your Leader</h2>
+            
+            <div class="candidate-box">
+                <div class="info">
+                    <h3>Krishna</h3>
+                    <p>Tech Club Leader </p>
+                </div>
+                <button class="vote-btn" onclick="addVote('A')">Vote Now</button>
+            </div>
+
+            <div class="candidate-box">
+                <div class="info">
+                    <h3>Aman</h3>
+                    <p>Student Union Leader</p>
+                </div>
+                <button class="vote-btn" onclick="addVote('B')">Vote Now</button>
+            </div>
+
+            <div class="candidate-box">
+                <div class="info">
+                    <h3>Lalit Yadav </h3>
+                    <p>Social Welfare Candidate</p>
+                </div>
+                <button class="vote-btn" onclick="addVote('C')">Vote Now</button>
+            </div>
+
+            <div class="nav-section">
+                <button class="switch-btn" onclick="showResults()">Go to Result Chart</button>
+            </div>
+        </div>
+
+        <div id="result-page" style="display: none;">
+            <h2>Live Election Statistics</h2>
+            <div class="chart-box">
+                <canvas id="voteChart"></canvas>
+            </div>
+            
+            <div class="nav-section">
+                <button class="switch-btn" onclick="showVoting()">Back to Candidate List</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
