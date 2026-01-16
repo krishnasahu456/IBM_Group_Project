@@ -58,7 +58,18 @@ function drawChart() {
         },
         options: {
             responsive: true,
-            maintainAspectRatio: false
+            maintainAspectRatio: false,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        precision: 0, 
+                        stepSize: 1
+                    }
+                }
+            },
+
+            
         }
     });
 }
